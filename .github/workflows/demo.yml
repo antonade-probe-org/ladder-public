@@ -1,0 +1,9 @@
+name: demo
+on:
+  workflow_dispatch:
+  pull_request:
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo neutral
